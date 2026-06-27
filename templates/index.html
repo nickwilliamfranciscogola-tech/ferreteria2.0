@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferretería El Tornillo de Oro</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header>
+
+    <h2>🔩 Ferretería El Tornillo de Oro</h2>
+
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/login">Administrador</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h1>Todo para Construcción y Hogar</h1>
+
+    <p>
+        Herramientas, pinturas, taladros, cemento y mucho más.
+    </p>
+
+</section>
+
+<h2 class="titulo">Nuestros Productos</h2>
+
+<div class="contenedor">
+
+{% for producto in productos %}
+
+<div class="card">
+
+    <img src="{{ producto.imagen }}" alt="{{ producto.nombre }}">
+
+    <h3>{{ producto.nombre }}</h3>
+
+    <p>{{ producto.precio }}</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+<footer>
+
+    <p>© 2026 Ferretería El Tornillo de Oro</p>
+
+</footer>
+
+</body>
+</html>

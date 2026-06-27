@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Administrador</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header>
+
+    <h2>🛠 Panel de Administración</h2>
+
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/logout">Cerrar sesión</a>
+    </nav>
+
+</header>
+
+<div class="admin">
+
+    <h2>Agregar Producto</h2>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="nombre"
+            placeholder="Nombre del producto"
+            required
+        >
+
+        <input
+            type="text"
+            name="precio"
+            placeholder="Precio (Ej: S/ 50)"
+            required
+        >
+
+        <input
+            type="text"
+            name="imagen"
+            placeholder="URL de la imagen"
+            required
+        >
+
+        <button type="submit">
+            Agregar Producto
+        </button>
+
+    </form>
+
+    <hr>
+
+    <h2>Lista de Productos</h2>
+
+    <table>
+
+        <tr>
+            <th>#</th>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Acción</th>
+        </tr>
+
+        {% for producto in productos %}
+
+        <tr>
+
+            <td>{{ loop.index }}</td>
+
+            <td>{{ producto.nombre }}</td>
+
+            <td>{{ producto.precio }}</td>
+
+            <td>
+                <a class="eliminar" href="/eliminar/{{ loop.index0 }}">
+                    Eliminar
+                </a>
+            </td>
+
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+</div>
+
+</body>
+</html>

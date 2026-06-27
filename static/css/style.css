@@ -1,0 +1,278 @@
+/* ===== GENERAL ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* ===== HEADER ===== */
+
+header{
+    background:#0B3D91;
+    color:white;
+    padding:15px 40px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+header a:hover{
+    color:#FFD54F;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+    background:#1565C0;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* ===== TITULOS ===== */
+
+.titulo{
+    text-align:center;
+    margin:40px 0;
+}
+
+/* ===== PRODUCTOS ===== */
+
+.contenedor{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+    padding:20px 40px 50px;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+}
+
+.card h3{
+
+    margin:15px;
+}
+
+.card p{
+
+    color:#ff6600;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    margin:15px;
+}
+
+/* ===== LOGIN ===== */
+
+.login{
+
+    width:350px;
+
+    background:white;
+
+    margin:80px auto;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 10px gray;
+}
+
+.login h2{
+
+    text-align:center;
+
+    margin-bottom:20px;
+}
+
+.login input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0;
+}
+
+.login button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#1565C0;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-size:16px;
+}
+
+.login button:hover{
+
+    background:#0B3D91;
+}
+
+/* ===== ADMIN ===== */
+
+.admin{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:30px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 10px gray;
+}
+
+.admin input{
+
+    width:100%;
+
+    padding:10px;
+
+    margin:10px 0;
+}
+
+.admin button{
+
+    background:green;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    cursor:pointer;
+}
+
+.admin button:hover{
+
+    background:darkgreen;
+}
+
+table{
+
+    width:100%;
+
+    margin-top:20px;
+
+    border-collapse:collapse;
+}
+
+th{
+
+    background:#1565C0;
+
+    color:white;
+
+    padding:12px;
+}
+
+td{
+
+    padding:12px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+}
+
+.eliminar{
+
+    background:red;
+
+    color:white;
+
+    padding:8px 15px;
+
+    text-decoration:none;
+
+    border-radius:5px;
+}
+
+.eliminar:hover{
+
+    background:#b30000;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+
+    background:#0B3D91;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:40px;
+}
